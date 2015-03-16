@@ -16,11 +16,17 @@ Erica Christensen
 
 ### About:
 
-Topp eleven i klassen har massor av press på sig och blir stressad av att hålla kolla på extra uppgifterna hon får.
+Topp eleven i klassen har massor av press på sig och blir stressad av att hålla kolla på extra uppgifterna hon får. Hon brukar plugga extra hemma pga att hon inte förstår några lärare.
 
 ## Persona 3
 
 ### Name:
+
+Johanna Wedholm
+
+### About:
+
+En tjej som nyss började i International College. Hon tycker om att vara uppdaterad om nyheter och allting som handlar om skolan. Hon är glömsk och brukar tappa bort sig.
 
 
 
