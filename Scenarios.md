@@ -16,8 +16,8 @@ Johanna är ny i skolan och kan inte sitt schema utantill. Hon kollar på hemsid
 
 ### Scenario 5
 
-Johanna är en nyfiken tjej. Hon tycker om att vara uppdaterat. Hon går in på hemsidan för att kolla vad det finns för nyheter.
+Johanna är en nyfiken tjej. Hon tycker om att vara uppdaterat. Hon går in på hemsidan för att kolla vad det finns för nyheter och vad det är för lunch
 
 ### Scenario 6
 
-Lovisa vill veta om hon kan få högre betyg på uppgifterna hon har redan gjort. Hon klickar på Studiesituation för att kolla på hennes betyg och var hon ligger till
+Lovisa vill veta om hon kan få högre betyg på uppgifterna hon har redan gjort. Hon klickar på Studiesituation för att kolla på hennes betyg och var hon ligger til
