@@ -1,23 +1,11 @@
 ### Scenario 1
 
-Lovisa vill kolla om det är värt att ansöka till 
+Lovisa vill kolla om det är värt att ansöka till NC University. Hon går in på hemsidan för att läsa om skolan och vad de har för program. 
 
 ### Scenario 2
 
-Erica vill förbättra hennes betyg ännu mer men kan inte förstå hennes lärares föreläsningar. Hon går in på hemsidan och skriver hur hennes lärare kan förbättra sig i förbättringsrutan.
+Erica har lite koll på vilka events som kommer. Hon kollar på hemsidan för att se och anmäla sig.
 
 ### Scenario 3
 
-Erica är väldigt stressad pga extra uppgifter då klickar hon på "uppgifter" och bockar in det hon har gjort för att ha bättre koll på hennes uppgifter och se vilka hon har gjort och behöver tänka på.
-
-### Scenario 4
-
-Johanna är ny i skolan och kan inte sitt schema utantill. Hon kollar på hemsidan för att schemat ligger där.
-
-### Scenario 5
-
-Johanna är en nyfiken tjej. Hon tycker om att vara uppdaterat. Hon går in på hemsidan för att kolla vad det finns för nyheter och vad det är för lunch
-
-### Scenario 6
-
-Lovisa vill veta om hon kan få högre betyg på uppgifterna hon har redan gjort. Hon klickar på Studiesituation för att kolla på hennes betyg och var hon ligger til
+Johanna vill hitta till skolan o går in på hemsidan för att hitta adressen. Hon hittar inte till skolan ändå, då ringer hon upp numret på hemsidan för att få mer information.
