@@ -1,6 +1,6 @@
 ### Scenario 1
 
-Lovisa vill kommunicera med sina lärare för att få bättre betyg men hon är väldigt blyg och vill inte prata med sina lärare face to face. Hon klickar på "Mejl" för att kommunicera med sina lärare.
+Lovisa vill kolla om det är värt att ansöka till 
 
 ### Scenario 2
 
