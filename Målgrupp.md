@@ -1,10 +1,7 @@
 ## Målgrupp
 
-Elever och föräldrar kommer ha tillgång till hemsidan.
+Målgrupp=folk som söker till skolan, elever och föräldrar
 
-Eleverna som jobbar/går på International College är engelsk talande eller kommer från en annan land.
-
-Elevernas mål att gå på International College är att kunna plugga i en lugn miljö och skaffa vänner från olika länder. Deras största mål är att studera vidare eller jobba utomlands och kunna språket.
-
-Deras mål med att besöka hemsidan är att förbättra elevernas betyg genom att kommunicera och kolla hur det går för de. De vill också kunna ge feedback till lärarna så de kan förbättra sig.
-
+Personer som söker till skolan och deras föräldrar kan gå in på hemsidan för att ha en bild hur skolan är eller anmäla sig till events, de kan även kolla upp vart skolan ligger osv.
+Elever som går på skolan kan också anmäla sig till olika events eller kolla upp kontaktinformation.
+Föräldrar kan gå in på hemsidan för att kolla vilken skola deras barn går på eller vill börja på. 
